@@ -6,7 +6,7 @@ class Stock:
     def current_price(self, new_price: float) -> None:
         self.prices.append(new_price)
 
-    # Se definen los precios como una lista para poder agregar
+    # Se definen los precios como una stack para poder agregar
     # y consultar nuevos precios fácilmente.
     def get_current_price(self) -> float:
         return self.prices[-1]

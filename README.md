@@ -11,14 +11,7 @@ Este proyecto implementa un sistema de gestión de portafolios que permite:
 - **Calcular operaciones de rebalanceo** automáticamente
 - **Generar reportes legibles** de las operaciones necesarias
 
-El sistema calcula la diferencia entre la asignación actual y la asignación objetivo, determinando qué acciones comprar o vender para mantener el balance deseado.
-
-## Flujo de Trabajo
-
-1. Crear acciones con precios iniciales
-2. Definir asignación objetivo del portafolio
-3. Ejecutar análisis de rebalanceo
-4. Generar reporte de operaciones necesarias
+El sistema calcula la diferencia entre la asignación actual y la asignación objetivo, determinando qué acciones comprar o vender para mantener el balance deseado. Además, puede ejecutar dichas acciones para luego aplicar un nuevo balance.
 
 ## 📁 Estructura del Proyecto
 
