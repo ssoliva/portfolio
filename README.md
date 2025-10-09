@@ -11,7 +11,11 @@ Este proyecto implementa un sistema de gestión de portafolios que permite:
 - **Calcular operaciones de rebalanceo** automáticamente
 - **Generar reportes legibles** de las operaciones necesarias
 
-El sistema calcula la diferencia entre la asignación actual y la asignación objetivo, determinando qué acciones comprar o vender para mantener el balance deseado. Además, puede ejecutar dichas acciones para luego aplicar un nuevo balance.
+El sistema calcula la diferencia entre la asignación actual y la asignación objetivo, determinando qué acciones comprar o vender para mantener el balance deseado. Además, puede ejecutar dichas acciones para luego aplicar un nuevo balance, mientras que calcula la pérdida o ganancia por operación y muestra la total al final de todos los escenarios.
+
+Como comentario general, aunque implicara un poquito más de código del necesario, me gusta poder visualizar de manera sencilla los resultados, por lo que junto con el _random_, llega a ser incluso entretenido ir ejecutando el programa 😁.
+
+Generalmente evito lo más que se pueda los comentarios, pero por el enunciado intenté dejar los que permitieran entender mis ideas al desarrollar.
 
 ## 📁 Estructura del Proyecto
 
@@ -50,3 +54,4 @@ Con todo esto en mente, fue (muy) necesario hacer los siguientes supuestos:
 - No hay limitaciones para comprar y vender stocks, se tiene oferta y demanda infinita.
 - La operación de balanceo se realiza respecto a un nuevo set _allocated_, por lo que presenta un cambio en el sistema.
 - El portafolio comienza vacío.
+- Siempre la suma del _aim_ da un total de 1. Esto significa que las _shares_ son equivalentes entre todos los _stocks_, lo que simplifica un poco el problema.

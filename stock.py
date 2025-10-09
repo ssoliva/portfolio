@@ -12,4 +12,4 @@ class Stock:
         return self.prices[-1]
 
     def __str__(self) -> str:
-        return self.name
+        return f"{self.name}: ${self.get_current_price()}"

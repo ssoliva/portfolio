@@ -12,3 +12,8 @@ class Operation:
 
         action = "Sell" if self.amount < 0 else "Buy"
         return f"{self.stock.name}: {action} {abs(int(self.amount * 100))}%"
+
+    def cost(self) -> float:
+        # Positive amount (buy) = negative cost (money spent)
+        # Negative amount (sell) = positive cost (money received)
+        return -self.amount * self.stock.get_current_price()
